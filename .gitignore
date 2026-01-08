@@ -1,0 +1,7 @@
+# Data
+study_data.xlsx
+*.xlsx
+
+# System
+__pycache__/
+.streamlit/secrets.toml
